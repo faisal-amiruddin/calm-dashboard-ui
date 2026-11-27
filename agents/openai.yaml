@@ -1,0 +1,4 @@
+interface:
+  display_name: "Calm Dashboard UI"
+  short_description: "Build calm dashboards with precise, responsive UI"
+  default_prompt: "Use $calm-dashboard-ui to build or refine this dashboard, including its responsive layout and interaction states."
